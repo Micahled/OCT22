@@ -1,0 +1,2 @@
+# OCT22
+openAI
